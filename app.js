@@ -1,7 +1,7 @@
 const http = require('http');
 
 const server = http.createServer((req, res) => {
-  res.end("Hello from DevOps CI/CD Project 🚀");
+  res.end("Hello from DevOps CI/CD Project ");
 });
 
 server.listen(3000, () => {
